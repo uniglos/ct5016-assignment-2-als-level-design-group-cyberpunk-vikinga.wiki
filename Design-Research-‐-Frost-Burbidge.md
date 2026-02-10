@@ -8,6 +8,8 @@ Though, Breath of the Wild does have some more open levels. In Divine Beasts, th
 
 Choice in levels can be a big help in allowing players to feel as though they have more agency, but also it can lead to the gameplay feeling less impactful due to less variance or exciting moments. Though, a lack of change can also lead to gameplay being less interesting to some players as they have to engage with it as the designers planned, with little room for innovation or emergent behaviours.
 
+
+
 Nintendo (2017) The Legend of Zelda: Breath of the Wild, Store.nintendo.co.uk. Available at: https://store.nintendo.co.uk/en/the-legend-of-zelda-breath-of-the-wild-70010000000023?srsltid=AfmBOopC_3HZjYrlvTtCSMOM0Jjwm6Z4RJ2RgUFVPcVu0oQPVi47DoeR (Accessed: 10 February 2026). 
 
 Monolith Productions (2017) Middle-EarthTM: Shadow of WarTM, Steam. Available at: https://store.steampowered.com/app/356190/Middleearth_Shadow_of_War/ (Accessed: 10 February 2026). 
