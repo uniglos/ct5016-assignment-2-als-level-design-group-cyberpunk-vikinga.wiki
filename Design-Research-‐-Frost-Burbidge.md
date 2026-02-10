@@ -7,9 +7,3 @@ To contrast, in The Legend of Zelda: Breath of the Wild (Nintendo, 2017), despit
 Though, Breath of the Wild does have some more open levels. In Divine Beasts, the player has to activate a certain amount of terminals to face the boss and complete the dungeon. These can be completed in any order, which gives the player the ability to complete its objectives in whatever order they wish. To make these puzzles feel more connected, the player has the ability to make large adjustments to the environment but moving the Divine Beast, meaning that solving one puzzle may alter another puzzle, or a solution to one puzzle could be reached while experimenting with another puzzle. Ultimately though, the puzzles must all be completed, so if a player does not wish to complete it, they have no alternatives. As well as that, all of the Divine Beasts end with a boss that must be defeated to finish the level, forcing the player to engage in that combat challenge.
 
 Choice in levels can be a big help in allowing players to feel as though they have more agency, but also it can lead to the gameplay feeling less impactful due to less variance or exciting moments. Though, a lack of change can also lead to gameplay being less interesting to some players as they have to engage with it as the designers planned, with little room for innovation or emergent behaviours.
-
-
-
-Nintendo (2017) The Legend of Zelda: Breath of the Wild, Store.nintendo.co.uk. Available at: https://store.nintendo.co.uk/en/the-legend-of-zelda-breath-of-the-wild-70010000000023?srsltid=AfmBOopC_3HZjYrlvTtCSMOM0Jjwm6Z4RJ2RgUFVPcVu0oQPVi47DoeR (Accessed: 10 February 2026). 
-
-Monolith Productions (2017) Middle-EarthTM: Shadow of WarTM, Steam. Available at: https://store.steampowered.com/app/356190/Middleearth_Shadow_of_War/ (Accessed: 10 February 2026). 
