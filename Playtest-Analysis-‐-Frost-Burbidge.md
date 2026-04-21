@@ -36,3 +36,5 @@ They were then asked about their least favourite moment in the level. Two respon
 <img width="801" height="410" alt="image" src="https://github.com/user-attachments/assets/febe7d9d-c5ed-47d2-b99e-25e34eb336da" />
 
 Finally, players were asked for additional comment, and the only notable response given was "I missed the gun at the start of the level!", an easy fix.
+
+Overall, players liked the level, but had a few minor issues. Most are easily fixable, and a few are fixed by already planned features. Overall, the level should have some more checkpoints, and have less issues with resource scarcity, as well as more content being added at the end.
