@@ -50,7 +50,7 @@ With checkpoints being added, playtesters felt there were a good number placed. 
 
 <img width="751" height="485" alt="image" src="https://github.com/user-attachments/assets/f0a5eb3c-bd65-4694-bf5d-5dc975dea0eb" />
 
-When it came to the boss enemy at the end of the level, opinions were very mixed. Some felt the idea of the boss was good, but the execution was poor. Some felt a health bar would alleviate some of the ire in combatting it. It was also said that the boss could be killed via takedown, defeating the purpose of its large healthpool. As a result, a health bar will be added, and the takedown hitbox will be removed. The mention of a key not being dropped was likely a result of the end of the level being partly unfinished at the time of the playtest, as there was two entrances to the boss arena, with only one door ever being able to be opened. It is likely that specific playtester assumed there was more to the level, as there was no final dialogue or cue to show that was the end of the level. This will also be remedied.
+When it came to the boss enemy at the end of the level, opinions were very mixed. Some felt the idea of the boss was good, but the execution was poor. Some felt a health bar would alleviate some of the ire in combatting it. One playtester suggested changing the boss colours to separate it from civilians. It was also said that the boss could be killed via takedown, defeating the purpose of its large healthpool. As a result, a health bar will be added, and the takedown hitbox will be removed. The mention of a key not being dropped was likely a result of the end of the level being partly unfinished at the time of the playtest, as there was two entrances to the boss arena, with only one door ever being able to be opened. It is likely that specific playtester assumed there was more to the level, as there was no final dialogue or cue to show that was the end of the level. This will also be remedied.
 
 <img width="754" height="485" alt="image" src="https://github.com/user-attachments/assets/c585cfd8-c8ba-41ba-8862-a93ca625caf9" />
 <img width="749" height="95" alt="image" src="https://github.com/user-attachments/assets/375cfba5-ac7f-48fc-8b14-a709c605cf0f" />
@@ -73,3 +73,19 @@ For additional comments, one suggestion that stood out was adding more lighting,
 
 Finally, the last question playtesters were asked was how many teddy bears they saw. While initially a strange question to ask, it served the purpose of determining how attentive playtesters were being to their surroundings, and would help future level iterations in making the environment clearer and more interesting to observe. As per the data, a majority of playtesters were not aware of any teddy bears. While a handful saw one or two, this implies that most players were approaching exploration on the surface level, and not taking the time to absorb their surroundings. With this in mind, the final level iteration will attempt to facilitate more exploration and observation.
 
+**Planned Updates For Final Iteration:**
+* Fixing known bugs (camera clipping, shoot button, dialogue reset)
+* More subtle guidance
+* Address alternate routes
+* Add to aesthetics
+* Adjust ammo pickups
+* Adjust health pickups
+* Add health bar to boss
+* Finish boss room
+* Add clear end-of-level cue
+* Remove boss takedown trigger
+* Change boss colours
+* Add to maze
+* Adjust bathroom puzzle
+* Add more lighting
+* Make environment more engaging to explore
