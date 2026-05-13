@@ -1,4 +1,4 @@
-### **As this was a shared feedback form split between level 1 and level 2, with two sections splitting them, some playtesters were confused and answered level 1 questions with level 2 in mind, and vice versa. As this analysis is regarding level 1, any answers not addressed in this analysis are due to them regarding level 2, and therefore have no precedent on level 1.**
+_**As this was a shared feedback form split between level 1 and level 2, with two sections splitting them, some playtesters were confused and answered level 1 questions with level 2 in mind, and vice versa. As this analysis is regarding level 1, any answers not addressed in this analysis are due to them regarding level 2, and therefore have no precedent on level 1.**_
 
 <img width="756" height="310" alt="image" src="https://github.com/user-attachments/assets/d2ac0712-c313-42b4-aa06-92afc10204b8" />
 
@@ -47,5 +47,13 @@ Particularly frustrating parts of the level included the end of the level, in th
 
 Additional comments allowed for a little more insight on general level issues and highlights. Dialogue was well-received, and the grenade and camera mechanics were praised. However, the camera and keycards were reported to not reset upon death, which will need to be addressed, alongside any other mechanics that do not reset.
 
-**Planned Updates:**
-* 
+**Planned Updates For Next Playtest:**
+* Add alternate routes
+* Make grenade energy recharge passively
+* Fix takedown issues
+* Add props and other aesthetic additions
+* Rework barracks climbing section
+* Add checkpoints
+* Rework combat areas, primarily large cargo bay
+* Investigate barracks vent
+* Make cameras and keycards reset upon death
