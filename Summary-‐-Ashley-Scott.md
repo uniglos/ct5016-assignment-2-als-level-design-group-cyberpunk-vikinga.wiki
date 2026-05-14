@@ -1,0 +1,7 @@
+Level 1 experienced major design changes as development progressed. As a result of both playtests, the level was iterated upon several times, changing and adapting to critiques and flaws, in order to improve the gameplay experience.
+
+Straying from the initial layout map, an entire alternate route to reach the final room was added, informed by similar level design in _**Dead Space** (Electronic Arts, 2008)._ This addition gave players a little more agency on how they may approach the level. Guidance is done organically, through lighting and props, to draw players towards certain areas in subtle ways.
+
+The addition of a boss fight at the end of the level was made after the first playtest, which was almost completely overhauled after the second playtest. Playtesters not realising that killing the boss meant the end of the game was remedied through ending dialogue, and the boss arena itself was outfitting with more props and smaller enemies to add more challenge and intensity.
+
+On the whole, the level was very well-received, despite its criticisms. The aesthetics and mechanics were enjoyed by most all playtesters, particularly the security cameras, and most issues were easily fixed, such as with the boss health bar.
