@@ -10,7 +10,7 @@ Next, a node map was created to get a baseline for how the map would progress. T
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/203f797b-3164-461b-9741-9ada937eaf05" />
 
-A top-down plan was created, based on the above node map, laying out in more detail how the level is to be built. Each aspect of the level, such as keycards, enemies, and props are represented by basic shapes, to display how they may be orientated within the level proper. Keycards and destructible doors lend themselves to puzzle-solving moments, and cameras add more intensity to combat areas and stealthier sections. Deciding that a more cramped level layout, in lieu of ____Dead Space__ (Electronic Arts, 2008)__, will facilitate the type of gameplay the level is to entail.
+A top-down plan was created, based on the above node map, laying out in more detail how the level is to be built. Each aspect of the level, such as keycards, enemies, and props are represented by basic shapes, to display how they may be orientated within the level proper. Keycards and destructible doors lend themselves to puzzle-solving moments, and cameras add more intensity to combat areas and stealthier sections. Deciding that a more cramped level layout, in lieu of _**Dead Space** (Electronic Arts, 2008)_, will facilitate the type of gameplay the level is to entail.
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/26f50c87-2b83-4050-8195-ba4f19b15fba" />
 
